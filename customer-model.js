@@ -1,0 +1,1 @@
+(function(root){function preset(key){const s=ScenarioModel.copy(CustomerData.central),m=s.segments[0],f=s.segments[1];if(key==='low'){m.market.tau=0;f.D=1;f.F=.96;}if(key==='high'){f.D=1.04;f.F=1.02;}return s;}root.CustomerModel={preset};})(globalThis);

@@ -1,0 +1,1 @@
+(function(root){function preset(key){const s=ScenarioModel.copy(SoftwareData.central);if(key==='low')s.segments.filter(x=>x.type==='funded').forEach(x=>x.D=1);if(key==='high')s.segments.filter(x=>x.type==='funded').forEach(x=>{x.D=x.id==='publisher'?1.2:1.15;x.F=1.05;});return s;}root.SoftwareModel={preset};})(globalThis);

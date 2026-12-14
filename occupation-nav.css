@@ -1,0 +1,31 @@
+header nav{align-items:center;flex-wrap:wrap}header .occupation-menu{position:relative;display:inline-block;margin-left:16px;z-index:60;font:inherit;color:inherit;border:0;background:transparent;overflow:visible}header .occupation-menu>summary{display:flex;align-items:center;gap:8px;list-style:none;padding:7px 0;border:0!important;font:inherit;font-weight:600;color:inherit;cursor:pointer}header .occupation-menu>summary::-webkit-details-marker{display:none}header .occupation-menu>summary:after{content:'';width:6px;height:6px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg);margin-top:-4px}header .occupation-menu[open]>summary:after{transform:rotate(225deg);margin-top:3px}header .occupation-links{position:absolute;right:0;top:100%;min-width:190px;background:#fff;border:1px solid #d8d0e7;border-radius:7px;padding:7px;box-shadow:0 8px 22px #251b501a;color:#251b50}header .occupation-links a{display:block;padding:10px 13px;font-size:14px;color:#251b50!important;text-decoration:none;white-space:nowrap;border-radius:4px}header .occupation-links a:hover,header .occupation-links a[aria-current=page]{background:#f0ebff;color:#6945e8!important}header .occupation-menu :focus-visible{outline:3px solid #6945e8;outline-offset:3px}@media(max-width:750px){header{flex-wrap:wrap}header .occupation-menu{margin-left:4px}header nav{display:flex;gap:12px!important}header .occupation-links{min-width:170px}}
+
+header nav .tycoon-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 38px;
+  padding: 5px 11px;
+  margin-left: 10px;
+  border-radius: 6px;
+  background: #262140;
+  color: #e4ffd0 !important;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+}
+header nav .tycoon-link:hover { background: #423268; }
+header nav .tycoon-link:focus-visible { outline: 2px solid #6945e8; outline-offset: 2px; }
+@media (max-width: 750px) { header nav .tycoon-link { margin-left: 0; } }
+
+header nav a.lesson-nav {
+  display: inline-flex;
+  align-items: center;
+  min-height: 38px;
+  padding: 5px 9px;
+  border: 1px solid #8296dc;
+  border-radius: 6px;
+  color: inherit;
+  font-weight: 750;
+  white-space: nowrap;
+}
+header nav a.lesson-nav:hover { text-decoration: underline; }
