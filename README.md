@@ -106,7 +106,7 @@ The optional extraction scripts use separate local research packages. The websit
 
 ### Deployment and storage
 
-[GitHub Actions](https://github.com/matthewyu8729/ai-labour-rebound/actions/workflows/pages.yml) tests and builds each push to `main`. Only the contents of `_site/ai-labour-rebound/` are uploaded to Pages. Each directory has its own entry page and relative links, so direct visits and refreshes work under the project prefix. A manual workflow run is also available.
+[GitHub Actions](https://github.com/matthewyu8729/ai-labour-rebound/actions/workflows/pages.yml) tests and builds each push to `main`. The workflow copies the verified build from `_site/ai-labour-rebound/` to the `gh-pages` publishing branch, adds a `.nojekyll` marker and a public commit identifier, requests a Pages build, then checks the live revision. Make edits on `main` because publication replaces the generated branch contents. Each directory has its own entry page and relative links, so direct visits and refreshes work under the project prefix. A manual workflow run is also available.
 
 Saved scenarios and campaigns belong to the browser origin. Use the Playground’s JSON export and import to move scenarios between hosts. Scenario links include the worksheet values in the URL. Avoid entering confidential information in a scenario you plan to share.
 

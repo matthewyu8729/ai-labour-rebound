@@ -9,7 +9,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: github-pages
+  group: research-site-pages
   cancel-in-progress: false
 
 jobs:
@@ -28,22 +28,57 @@ jobs:
       - name: Validate references and build the static project
         run: node production-check.js --build
       - name: Upload only the public site
-        uses: actions/upload-pages-artifact@v4
+        uses: actions/upload-artifact@v4
         with:
-          path: _site/ai-labour-rebound
+          name: research-site
+          path: _site/ai-labour-rebound/
+          if-no-files-found: error
+          retention-days: 3
 
   deploy:
     needs: build
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 12
     permissions:
+      contents: write
       pages: write
-      id-token: write
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - name: Deploy to GitHub Pages
-        id: deployment
-        uses: actions/deploy-pages@v4
+      - uses: actions/checkout@v6
+        with:
+          ref: gh-pages
+          path: published
+      - uses: actions/download-artifact@v4
+        with:
+          name: research-site
+          path: site
+      - name: Update the Pages publishing branch
+        run: |
+          test -s site/index.html
+          touch site/.nojekyll
+          echo "$GITHUB_SHA" > site/build-revision.txt
+          rsync -a --delete --exclude='/.git' site/ published/
+          cd published
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add --all
+          if ! git diff --cached --quiet; then
+            git commit -m "Publish research site from $GITHUB_SHA"
+            git push origin HEAD:gh-pages
+          fi
+      - name: Request publication and verify the live revision
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # A push made by the workflow token does not itself start a Pages build.
+          gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"
+          url="https://${GITHUB_REPOSITORY_OWNER}.github.io/${GITHUB_REPOSITORY#*/}/"
+          for attempt in {1..50}; do
+            if [[ "$(curl -fsSL --max-time 8 "${url}build-revision.txt?ref=$GITHUB_SHA&check=$attempt")" == "$GITHUB_SHA" ]]; then
+              echo "[View the published site]($url)" >> "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+            sleep 10
+          done
+          echo "::error::The expected Pages revision did not appear."
+          exit 1
