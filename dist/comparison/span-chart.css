@@ -1,0 +1,139 @@
+.span-figure {
+  --axis-ink: #5532a4;
+  background: #fff;
+  border: 1px solid #d3dbeb;
+  border-radius: .65rem;
+  padding: clamp(.8rem, 2.3vw, 1.6rem);
+}
+.span-figure h2 { margin: 0; font-size: clamp(1.3rem, 3vw, 1.8rem); }
+.span-note { font-size: .9rem; color: #405760; margin: .5rem 0; }
+.span-legend {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 1.2rem;
+  row-gap: .4rem;
+  list-style: none;
+  padding: 0;
+  margin: .9rem 0 .4rem;
+  font-size: .85rem;
+}
+.span-legend li { display: flex; align-items: center; gap: .5rem; }
+.span-grid { display: grid; grid-template-columns: minmax(150px, 225px) minmax(0, 1fr); align-items: center; }
+.span-plot { margin: 1.4rem 14px .35rem 0; }
+.span-track { position: relative; min-width: 0; }
+.span-axis-track { height: 26px; border-bottom: 1px solid #d3dbeb; }
+.span-tick {
+  position: absolute;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  font-size: .78rem;
+  color: #49616a;
+  font-variant-numeric: tabular-nums;
+}
+.span-tick.full { color: #4d298e; font-weight: 700; }
+.span-row-track { height: 64px; border-bottom: 1px solid #eff0f5; }
+.span-row:last-child .span-row-track { border-bottom-color: #d3dbeb; }
+.span-row-name {
+  justify-self: start;
+  font: inherit;
+  font-size: .9rem;
+  font-weight: 700;
+  text-align: left;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+  color: #352765;
+  background: transparent;
+  border: 0;
+  padding: .45rem .65rem .45rem 0;
+  cursor: pointer;
+}
+.span-gridline { position: absolute; inset-block: 0; border-left: 1px solid #e8eaf2; pointer-events: none; }
+.span-gridline.zero { border-left-color: #8995a6; }
+.span-gridline.full { border-left: 2px dashed var(--axis-ink); }
+.span-range {
+  position: absolute;
+  top: 50%;
+  height: 2px;
+  background: #7989a7;
+  pointer-events: none;
+}
+.span-marker {
+  position: absolute;
+  top: calc(50% + var(--shift, 0px));
+  transform: translate(-50%, -50%);
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  border-radius: 50%;
+  cursor: pointer;
+  z-index: 1;
+}
+.span-marker:focus-visible, .span-marker:hover { z-index: 4; }
+.span-marker.raised::before, .span-marker.lowered::before {
+  content: '';
+  width: 1px;
+  height: 29px;
+  background: #7989a7;
+  position: absolute;
+  left: 50%;
+}
+.span-marker.raised::before { top: 50%; }
+.span-marker.lowered::before { bottom: 50%; }
+.span-symbol {
+  width: 10px;
+  height: 10px;
+  position: relative;
+  display: inline-block;
+}
+.span-symbol.low { background: #bf5d23; transform: rotate(45deg); }
+.span-symbol.central { width: 15px; height: 15px; background: #5532a4; border-radius: 50%; }
+.span-symbol.high { width: 14px; height: 13px; background: #007b6c; clip-path: polygon(50% 0, 100% 100%, 0 100%); }
+.span-central-number {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  left: calc(50% + 12px);
+  font-size: .79rem;
+  font-weight: 700;
+  color: #402580;
+  background: #fff;
+  padding: 1px 2px;
+  white-space: nowrap;
+  pointer-events: none;
+}
+.span-tip {
+  position: absolute;
+  bottom: calc(50% + 15px);
+  z-index: 6;
+  width: max-content;
+  max-width: min(280px, 100%);
+  background: #2e2457;
+  color: #fff;
+  border-radius: .4rem;
+  padding: .6rem .7rem;
+  font-size: .82rem;
+  line-height: 1.35;
+  pointer-events: none;
+  box-shadow: 0 3px 9px #24213b32;
+}
+.span-axis-title { text-align: center; margin: .75rem auto 0; font-size: .88rem; font-weight: 700; }
+.span-disclosure { padding: .7rem 0; border-bottom: 1px solid #d4dceb; }
+.span-disclosure summary { padding: .35rem 0; color: #48377c; font-weight: 700; cursor: pointer; }
+.span-selector-label { display: block; margin-top: .5rem; font-weight: 700; font-size: .9rem; }
+#span-occupation { margin-top: .25rem; font: inherit; padding: .4rem; max-width: 100%; }
+.span-source { font-size: .9rem; }
+.span-detail tbody th { min-width: 13rem; }
+@media (max-width: 760px) {
+  .span-grid { grid-template-columns: minmax(0,1fr); }
+  .span-axis-spacer { display: none; }
+  .span-axis-track { height: 24px; }
+  .span-plot { margin-inline: 10px; }
+  .span-row-track { height: 74px; }
+  .span-row-name { padding: .65rem 0 0; position: relative; z-index: 5; }
+  .span-tick { font-size: .7rem; }
+  .span-tick:not(.full):not([data-reference]) { display: none; }
+}

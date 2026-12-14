@@ -1,0 +1,9 @@
+const assert=require('assert'),fs=require('fs'),vm=require('vm');for(const x of ['model','scenario-model','graphic-data','graphic-model'])require('./dist/'+x+'.js');
+const near=(a,b)=>assert(Math.abs(a-b)<1e-8*Math.max(1,Math.abs(b)),a+' != '+b);const expected={low:[-12.716441436929807,-.04659697510865268],central:[68.14693777510353,-.013168055420365476],high:[172.75791029703333,.03007811896692547]};
+for(const [k,e] of Object.entries(expected)){const s=GraphicModel.preset(k),r=ScenarioModel.calculate(s);assert(r.valid&&r.totalValid);near(r.totalRebound,e[0]);near(r.net,e[1]);assert.deepStrictEqual(ScenarioModel.deserialize(ScenarioModel.serialize(s)),s);console.log(k,r.totalRebound,r.net);}
+const s=GraphicModel.preset('central');for(const t of [ScenarioModel.elasticityThreshold(s,'external'),ScenarioModel.revenueThreshold(s)]){assert.equal(t.status,'solved');near(t.result.Htotal,t.result.H0);}
+near(ScenarioModel.calculate(s).H0,253100*2000);assert.equal(s.M,0);assert.equal(GraphicData.ranges.find(r=>r['JSON path']==='M').Central,null);
+const ids=new Set(GraphicData.workbook.Literature.map(x=>x.ID));for(const r of GraphicData.ranges)for(const id of (r['Supporting IDs']||'').split(/[,;]\s*/).filter(Boolean))assert(ids.has(id),id);
+console.log('Graphic presets, baseline, thresholds, source IDs and unresolved M reconciliation passed.');
+
+const vm2=require("vm");vm2.runInThisContext(require("fs").readFileSync("dist/comparison/span-data.js","utf8")+";globalThis.activeComparison=comparisonSpanData;");const markers=activeComparison.find(x=>x.key==="graphic").markers;for(const [i,k] of ["low","central","high"].entries()){const r=ScenarioModel.calculate(GraphicModel.preset(k));near(r.totalRebound,markers[i].rebound);near(r.net*100,markers[i].net);}console.log("All presets match the current comparison chart records.");

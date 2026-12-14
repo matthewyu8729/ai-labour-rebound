@@ -1,0 +1,1074 @@
+{
+  "title": "Understanding Jevons’ Paradox",
+  "creditsPath": "./credits.html",
+  "coverage": {
+    "missingRequestedAssets": [],
+    "notes": [
+      "All requested subjects have a local asset. Some original-size downloads were rate limited. Official display derivatives of the same source image were used for the Jevons portrait, Gutenberg Genesis folio, ATM, LED bulb and perception engineer.",
+      "The VisiCalc PNG is preserved at its native 560 × 384 resolution. The historical newspaper scan is 725 pixels wide.",
+      "For the lesson, keep the hero eager, lazy-load later figures, and use the specified dimensions to reserve space. Use the original aspect ratio for documentary and archival material.",
+      "Display the credit with each figure or link its creditPath from the caption. Keep CC BY-SA versions of the image under their listed license and update the credits when replacing an image."
+    ]
+  },
+  "assets": [
+    {
+      "id": "industrial-revolution",
+      "filename": "industrial-revolution.webp",
+      "path": "./industrial-revolution.webp",
+      "creditPath": "./credits.html#industrial-revolution",
+      "title": "Coalbrookdale by Night (1801)",
+      "kind": "Archival",
+      "creator": "Philip James de Loutherbourg",
+      "credit": "Philip James de Loutherbourg · Science Museum, London (painting), The Yorck Project via Wikimedia Commons (reproduction)",
+      "source": "Science Museum, London (painting), The Yorck Project via Wikimedia Commons (reproduction)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Philipp_Jakob_Loutherbourg_d._J._002.jpg",
+      "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/42/Philipp_Jakob_Loutherbourg_d._J._002.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/4/42/Philipp_Jakob_Loutherbourg_d._J._002.jpg",
+      "license": {
+        "name": "Public domain",
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/"
+      },
+      "changes": "Resized and converted to WebP.",
+      "alt": "Orange furnace light and smoke rise behind the dark buildings of Coalbrookdale.",
+      "width": 1920,
+      "height": 1227,
+      "bytes": 247142,
+      "downloadedDimensions": {
+        "width": 2048,
+        "height": 1309
+      },
+      "recommendedAspectRatio": "1920:1227",
+      "recommendedDimensions": {
+        "width": 1920,
+        "height": 1227
+      },
+      "intendedPlacement": [
+        {
+          "chapter": 1,
+          "slot": "Hero"
+        },
+        {
+          "chapter": 9,
+          "slot": "Industrial half of the coal-to-AI transition"
+        }
+      ],
+      "educationalPurpose": "Set the Industrial Revolution scene and connect industrial growth with the coal story.",
+      "idealImage": "A wide period landscape with industrial buildings and a clearly visible furnace glow."
+    },
+    {
+      "id": "jevons-portrait",
+      "filename": "jevons-portrait.webp",
+      "path": "./jevons-portrait.webp",
+      "creditPath": "./credits.html#jevons-portrait",
+      "title": "William Stanley Jevons (1858)",
+      "kind": "Archival",
+      "creator": "Unidentified photographer",
+      "credit": "Unidentified photographer · Jevons Family Papers, University of Manchester Libraries",
+      "source": "Jevons Family Papers, University of Manchester Libraries",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:William_Stanley_Jevons_1858_extract.jpg",
+      "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/26/William_Stanley_Jevons_1858_extract.jpg",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/William_Stanley_Jevons_1858_extract.jpg/960px-William_Stanley_Jevons_1858_extract.jpg",
+      "license": {
+        "name": "Public domain",
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/"
+      },
+      "changes": "Converted to WebP.",
+      "alt": "A young William Stanley Jevons sits in a light coat and dark bow tie.",
+      "width": 960,
+      "height": 1315,
+      "bytes": 161264,
+      "downloadedDimensions": {
+        "width": 960,
+        "height": 1315
+      },
+      "recommendedAspectRatio": "960:1315",
+      "recommendedDimensions": {
+        "width": 960,
+        "height": 1315
+      },
+      "intendedPlacement": [
+        {
+          "chapter": 2,
+          "slot": "Jevons portrait beside his quotation"
+        }
+      ],
+      "educationalPurpose": "Introduce the economist behind the 1865 argument.",
+      "idealImage": "A genuine portrait with room around Jevons’s face for a small vertical figure."
+    },
+    {
+      "id": "early-steam-engine",
+      "filename": "early-steam-engine.webp",
+      "path": "./early-steam-engine.webp",
+      "creditPath": "./credits.html#early-steam-engine",
+      "title": "Working replica of the 1712 Newcomen engine",
+      "kind": "Museum photograph",
+      "creator": "Tony Hisgett",
+      "credit": "Tony Hisgett · Wikimedia Commons",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Steam_Engine_(3452171951).jpg",
+      "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Steam_Engine_%283452171951%29.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Steam_Engine_%283452171951%29.jpg",
+      "license": {
+        "name": "CC BY 2.0",
+        "url": "https://creativecommons.org/licenses/by/2.0/"
+      },
+      "changes": "Resized and converted to WebP.",
+      "alt": "Steam rises from a rounded boiler beneath a vertical cylinder in a brick engine house.",
+      "width": 1440,
+      "height": 960,
+      "bytes": 112278,
+      "downloadedDimensions": {
+        "width": 4752,
+        "height": 3168
+      },
+      "recommendedAspectRatio": "1440:960",
+      "recommendedDimensions": {
+        "width": 1440,
+        "height": 960
+      },
+      "intendedPlacement": [
+        {
+          "chapter": 2,
+          "slot": "Early steam engines"
+        },
+        {
+          "chapter": 3,
+          "slot": "Steam engine experiment introduction"
+        }
+      ],
+      "educationalPurpose": "Show the boiler and cylinder of the engine type originally used to pump water from mines.",
+      "idealImage": "A museum photograph of a faithful operational replica with engine components visible.",
+      "editorialNote": "Photographed in 2009 at the Black Country Living Museum. The depicted machine is a full-size replica."
+    },
+    {
+      "id": "newcomen-drawing",
+      "filename": "newcomen-drawing.webp",
+      "path": "./newcomen-drawing.webp",
+      "creditPath": "./credits.html#newcomen-drawing",
+      "title": "Newcomen atmospheric pumping engine",
+      "kind": "Archival",
+      "creator": "Unidentified illustrator",
+      "credit": "Unidentified illustrator · Museums Victoria, Tangyes Lantern Slide Collection, MM 43916",
+      "source": "Museums Victoria, Tangyes Lantern Slide Collection, MM 43916",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lantern_Slide_-_Tangyes_Ltd,_Diagram,Newcomen%27s_Atmospheric_Steam_Pumping_Engine,_circa_1910.jpg",
+      "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/01/Lantern_Slide_-_Tangyes_Ltd%2C_Diagram%2CNewcomen%27s_Atmospheric_Steam_Pumping_Engine%2C_circa_1910.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/0/01/Lantern_Slide_-_Tangyes_Ltd%2C_Diagram%2CNewcomen%27s_Atmospheric_Steam_Pumping_Engine%2C_circa_1910.jpg",
+      "license": {
+        "name": "Public domain",
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/"
+      },
+      "changes": "Resized and converted to WebP.",
+      "alt": "A lantern slide shows a line drawing of a boiler and beam-operated pumping mechanism.",
+      "width": 1440,
+      "height": 1436,
+      "bytes": 221004,
+      "downloadedDimensions": {
+        "width": 3000,
+        "height": 2992
+      },
+      "recommendedAspectRatio": "1440:1436",
+      "recommendedDimensions": {
+        "width": 1440,
+        "height": 1436
+      },
+      "intendedPlacement": [
+        {
+          "chapter": 2,
+          "slot": "Early engine detail beside the Watt engraving"
+        },
+        {
+          "chapter": 3,
+          "slot": "Steam engine experiment detail"
+        }
+      ],
+      "educationalPurpose": "Give viewers a diagram to compare with Watt’s later design.",
+      "idealImage": "An archival line drawing with the beam, pump, and boiler visible at card size.",
+      "editorialNote": "Lantern slide from around 1910, copied from an 1826 drawing."
+    },
+    {
+      "id": "improved-steam-engine",
+      "filename": "improved-steam-engine.webp",
+      "path": "./improved-steam-engine.webp",
+      "creditPath": "./credits.html#improved-steam-engine",
+      "title": "Watt’s double steam engine from his 1782 specification",
+      "kind": "Archival",
+      "creator": "John Robison (source publication)",
+      "credit": "John Robison (source publication) · Library of Congress via Wikimedia Commons",
+      "source": "Library of Congress via Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Steam_engine_-_Mr._Watt%27s_double_steam_engine_from_his_specification_of_1782_LCCN2006691752.jpg",
+      "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/82/Steam_engine_-_Mr._Watt%27s_double_steam_engine_from_his_specification_of_1782_LCCN2006691752.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/8/82/Steam_engine_-_Mr._Watt%27s_double_steam_engine_from_his_specification_of_1782_LCCN2006691752.jpg",
+      "license": {
+        "name": "Public domain",
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/"
+      },
+      "changes": "Resized and converted to WebP.",
+      "alt": "An engraving shows the main beam, cylinders, and flywheel of Watt’s double steam engine.",
+      "width": 1142,
+      "height": 1440,
+      "bytes": 244378,
+      "downloadedDimensions": {
+        "width": 3249,
+        "height": 4096
+      },
+      "recommendedAspectRatio": "1142:1440",
+      "recommendedDimensions": {
+        "width": 1142,
+        "height": 1440
+      },
+      "intendedPlacement": [
+        {
+          "chapter": 2,
+          "slot": "Improved steam engine stage"
+        },
+        {
+          "chapter": 5,
+          "slot": "Coal and steam case study"
+        }
+      ],
+      "educationalPurpose": "Provide a period technical view of Watt’s improved steam technology.",
+      "idealImage": "A legible patent-derived engraving that can sit beside the Newcomen drawing.",
+      "editorialNote": "Engraving published in 1822 after the 1782 specification."
+    },
+    {
+      "id": "coal-mining",
+      "filename": "coal-mining.webp",
+      "path": "./coal-mining.webp",
+      "creditPath": "./credits.html#coal-mining",
+      "title": "Coal drilling at Laura Mine (1908)",
+      "kind": "Archival",
+      "creator": "Lewis Wickes Hine",
+      "credit": "Lewis Wickes Hine · National Child Labor Committee collection, Library of Congress, Prints and Photographs Division",
+      "source": "National Child Labor Committee collection, Library of Congress, Prints and Photographs Division",
+      "sourceUrl": "https://www.loc.gov/pictures/item/2018673707/",
+      "originalImageUrl": "https://tile.loc.gov/storage-services/master/pnp/nclc/01000/01048u.tif",
+      "downloadUrl": "https://tile.loc.gov/storage-services/master/pnp/nclc/01000/01048u.tif",
+      "license": {
+        "name": "No known restrictions on publication (Library of Congress)",
+        "url": "https://www.loc.gov/pictures/item/2018673707/#rights"
+      },
+      "changes": "Resized and converted to WebP.",
+      "alt": "A man operates a coal drill while a boy works beside him in the Laura Mine.",
+      "width": 1440,
+      "height": 1008,
+      "bytes": 101110,
+      "downloadedDimensions": {
+        "width": 5000,
+        "height": 3501
+      },
+      "recommendedAspectRatio": "1440:1008",
+      "recommendedDimensions": {
+        "width": 1440,
+        "height": 1008
+      },
+      "intendedPlacement": [
+        {
+          "chapter": 2,
+          "slot": "Mining branch"
+        },
+        {
+          "chapter": 5,
+          "slot": "Coal and steam case study"
+        }
+      ],
+      "educationalPurpose": "Connect coal consumption with the labor and equipment required to extract coal.",
+      "idealImage": "An archival photograph showing workers and machinery at a coal face.",
+      "editorialNote": "This is a 1908 U.S. mine photograph. Its role is to illustrate coal extraction."
+    },
+    {
+      "id": "steam-factory",
+      "filename": "steam-factory.webp",
+      "path": "./steam-factory.webp",
+      "creditPath": "./credits.html#steam-factory",
+      "title": "Hallowell Cotton Mill steam room",
+      "kind": "Archival",
+      "creator": "Dennis Griggs",
+      "credit": "Dennis Griggs · Historic American Engineering Record, Library of Congress",
+      "source": "Historic American Engineering Record, Library of Congress",
+      "sourceUrl": "https://www.loc.gov/resource/hhh.me0060.photos/",
+      "originalImageUrl": "https://tile.loc.gov/storage-services/master/pnp/habshaer/me/me0000/me0060/photos/088212pu.tif",
+      "downloadUrl": "https://tile.loc.gov/storage-services/master/pnp/habshaer/me/me0000/me0060/photos/088212pu.tif",
+      "license": {
+        "name": "HAER photograph with no known restrictions on publication",
+        "url": "https://guides.loc.gov/p-and-p-rights-and-restrictions/rights"
+      },
+      "changes": "Resized and converted to WebP.",
+      "alt": "A large cylindrical boiler stands in the dark brick steam room of Hallowell Cotton Mill.",
+      "width": 1440,
+      "height": 1146,
+      "bytes": 179710,
+      "downloadedDimensions": {
+        "width": 4602,
+        "height": 3662
+      },
+      "recommendedAspectRatio": "1440:1146",
+      "recommendedDimensions": {
+        "width": 1440,
+        "height": 1146
+      },
+      "intendedPlacement": [
+        {
+          "chapter": 2,
+          "slot": "Factory applications branch"
+        },
+        {
+          "chapter": 5,
+          "slot": "Coal and steam case study"
+        }
+      ],
+      "educationalPurpose": "Show the infrastructure used to supply steam to a mill.",
+      "idealImage": "A well-preserved view of a documented steam-powered mill or its boiler room.",
+      "editorialNote": "Photographed for HAER in 1979 at the mill built in 1844."
+    },
+    {
+      "id": "steam-railway",
+      "filename": "steam-railway.webp",
+      "path": "./steam-railway.webp",
+      "creditPath": "./credits.html#steam-railway",
+      "title": "The Express Train (1859)",
+      "kind": "Archival",
+      "creator": "Charles Parsons, lithographed and published by Currier & Ives",
+      "credit": "Charles Parsons and Currier & Ives · The Metropolitan Museum of Art, New York · Gift of George S. Amory, in memory of his wife, Renée Carhart Amory, 1966",
+      "source": "The Metropolitan Museum of Art, Open Access",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/358904",
+      "originalImageUrl": "https://images.metmuseum.org/CRDImages/dp/original/DR178.jpg",
+      "downloadUrl": "https://images.metmuseum.org/CRDImages/dp/original/DR178.jpg",
+      "license": {
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "changes": "Resized and converted to WebP.",
+      "alt": "A steam locomotive trails black smoke as it pulls passenger cars through open countryside.",
+      "width": 1600,
+      "height": 1173,
+      "bytes": 97708,
+      "downloadedDimensions": {
+        "width": 1752,
+        "height": 1284
+      },
+      "recommendedAspectRatio": "1600:1173",
+      "recommendedDimensions": {
+        "width": 1600,
+        "height": 1173
+      },
+      "intendedPlacement": [
+        {
+          "chapter": 2,
+          "slot": "Railway applications branch"
+        },
+        {
+          "chapter": 5,
+          "slot": "Coal and steam case study lead image"
+        }
+      ],
+      "educationalPurpose": "Show the expansion of steam power into passenger transport.",
+      "idealImage": "A wide nineteenth-century railway image with the engine and its train clearly visible."
+    },
+    {
+      "id": "john-bull",
+      "filename": "john-bull.webp",
+      "path": "./john-bull.webp",
+      "creditPath": "./credits.html#john-bull",
+      "title": "John Bull steam locomotive (1831)",
+      "kind": "Museum photograph",
+      "creator": "Robert Stephenson and Company (locomotive maker)",
+      "credit": "Robert Stephenson and Company (maker) · Smithsonian National Museum of American History (image) · Pennsylvania Railroad Co. (object credit)",
+      "source": "Smithsonian National Museum of American History",
+      "sourceUrl": "https://www.si.edu/object/steam-locomotive-john-bull:nmah_841968",
+      "originalImageUrl": "https://ids.si.edu/ids/deliveryService?id=NMAH-ET2013-16571&max_w=1800",
+      "downloadUrl": "https://ids.si.edu/ids/deliveryService?id=NMAH-ET2013-16571&max_w=1800",
+      "license": {
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "changes": "Resized and converted to WebP.",
+      "alt": "A black steam locomotive and its tender sit behind a low green barrier in the Smithsonian.",
+      "width": 1440,
+      "height": 1048,
+      "bytes": 196914,
+      "downloadedDimensions": {
+        "width": 1800,
+        "height": 1310
+      },
+      "recommendedAspectRatio": "1440:1048",
+      "recommendedDimensions": {
+        "width": 1440,
+        "height": 1048
+      },
+      "intendedPlacement": [
+        {
+          "chapter": 5,
+          "slot": "Coal and steam case study object detail"
+        }
+      ],
+      "educationalPurpose": "Pair a period railway scene with a surviving early locomotive.",
+      "idealImage": "A clear museum image showing the profile of a documented early steam locomotive."
+    },
+    {
+      "id": "printing-press",
+      "filename": "printing-press.webp",
+      "path": "./printing-press.webp",
+      "creditPath": "./credits.html#printing-press",
+      "title": "Gutenberg-style printing press replica",
+      "kind": "Museum photograph",
+      "creator": "International Printing Museum",
+      "credit": "International Printing Museum · Wikimedia Commons",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gutenberg_press.png",
+      "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/96/Gutenberg_press.png",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/9/96/Gutenberg_press.png",
+      "license": {
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "changes": "Resized and converted to WebP.",
+      "alt": "A wooden screw press with an open paper frame and extended printing bed.",
+      "width": 1080,
+      "height": 1440,
+      "bytes": 56594,
+      "downloadedDimensions": {
+        "width": 1874,
+        "height": 2499
+      },
+      "recommendedAspectRatio": "1080:1440",
+      "recommendedDimensions": {
+        "width": 1080,
+        "height": 1440
+      },
+      "intendedPlacement": [
+        {
+          "chapter": 4,
+          "slot": "New applications node"
+        },
+        {
+          "chapter": 5,
+          "slot": "Printing case study bottleneck and innovation"
+        }
+      ],
+      "educationalPurpose": "Make the press mechanism visible before showing the different kinds of printed materials.",
+      "idealImage": "An isolated, complete wooden screw press with a readable silhouette.",
+      "editorialNote": "Museum replica, photographed in 2026."
+    },
+    {
+      "id": "printed-book",
+      "filename": "printed-book.webp",
+      "path": "./printed-book.webp",
+      "creditPath": "./credits.html#printed-book",
+      "title": "Opening of Genesis in the Gutenberg Bible (c. 1455)",
+      "kind": "Archival",
+      "creator": "Johannes Gutenberg (printer), Jossi (scan)",
+      "credit": "Johannes Gutenberg (printer), Jossi (scan) · Staatsbibliothek zu Berlin copy via Wikimedia Commons",
+      "source": "Staatsbibliothek zu Berlin copy via Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gutenberg_Bible_B42_Genesis.JPG",
+      "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/56/Gutenberg_Bible_B42_Genesis.JPG",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Gutenberg_Bible_B42_Genesis.JPG/960px-Gutenberg_Bible_B42_Genesis.JPG",
+      "license": {
+        "name": "Public domain",
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/"
+      },
+      "changes": "Converted to WebP.",
+      "alt": "Two columns of black print are surrounded by painted flowers and a large blue initial.",
+      "width": 960,
+      "height": 1349,
+      "bytes": 439748,
+      "downloadedDimensions": {
+        "width": 960,
+        "height": 1349
+      },
+      "recommendedAspectRatio": "960:1349",
+      "recommendedDimensions": {
+        "width": 960,
+        "height": 1349
+      },
+      "intendedPlacement": [
+        {
+          "chapter": 5,
+          "slot": "Printing case study reveal: books"
+        }
+      ],
+      "educationalPurpose": "Show printed type alongside a hand-painted border in an early printed book.",
+      "idealImage": "A high-resolution folio with dense printed text and visible decoration."
+    },
+    {
+      "id": "historical-newspaper",
+      "filename": "historical-newspaper.webp",
+      "path": "./historical-newspaper.webp",
+      "creditPath": "./credits.html#historical-newspaper",
+      "title": "The New-York Weekly Journal (November 25, 1734)",
+      "kind": "Archival",
+      "creator": "John Peter Zenger (printer and publisher)",
+      "credit": "John Peter Zenger (printer and publisher) · Serial and Government Publications Division, Library of Congress",
+      "source": "Serial and Government Publications Division, Library of Congress",
+      "sourceUrl": "https://www.loc.gov/exhibits/bay-psalm-book-and-american-printing/online-exhibition.html#obj027",
+      "originalImageUrl": "https://www.loc.gov/exhibits/bay-psalm-book-and-american-printing/images/bp0027_enlarge.jpg",
+      "downloadUrl": "https://www.loc.gov/exhibits/bay-psalm-book-and-american-printing/images/bp0027_enlarge.jpg",
+      "license": {
+        "name": "Public domain",
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/"
+      },
+      "changes": "Converted to WebP.",
+      "alt": "The 1734 New-York Weekly Journal masthead sits above two tightly set columns of type.",
+      "width": 725,
+      "height": 1166,
+      "bytes": 192994,
+      "downloadedDimensions": {
+        "width": 725,
+        "height": 1166
+      },
+      "recommendedAspectRatio": "725:1166",
+      "recommendedDimensions": {
+        "width": 725,
+        "height": 1166
+      },
+      "intendedPlacement": [
+        {
+          "chapter": 5,
+          "slot": "Printing case study reveal: newspapers"
+        }
+      ],
+      "educationalPurpose": "Illustrate a recurring form of publication made possible by printing.",
+      "idealImage": "An eighteenth-century front page with a legible masthead at thumbnail size.",
+      "editorialNote": "The source scan is 725 pixels wide. Use it as a portrait figure with a link to the source for reading."
+    },
+    {
+      "id": "historical-pamphlet",
+      "filename": "historical-pamphlet.webp",
+      "path": "./historical-pamphlet.webp",
+      "creditPath": "./credits.html#historical-pamphlet",
+      "title": "Title page of Common Sense (1776)",
+      "kind": "Archival",
+      "creator": "Thomas Paine (author), John Carter (Providence reprint)",
+      "credit": "Thomas Paine (author), John Carter (Providence reprint) · Batchelder Collection, Library of Congress",
+      "source": "Batchelder Collection, Library of Congress",
+      "sourceUrl": "https://www.loc.gov/item/18023774/",
+      "originalImageUrl": "https://tile.loc.gov/image-services/iiif/public:rbc:2025batch18023774cp2:0004/full/pct:50.0/0/default.jpg",
+      "downloadUrl": "https://tile.loc.gov/image-services/iiif/public:rbc:2025batch18023774cp2:0004/full/pct:50.0/0/default.jpg",
+      "license": {
+        "name": "Public domain",
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/"
+      },
+      "changes": "Resized and converted to WebP.",
+      "alt": "The title page of Common Sense shows spaced lettering and a Providence imprint.",
+      "width": 967,
+      "height": 1440,
+      "bytes": 131626,
+      "downloadedDimensions": {
+        "width": 1278,
+        "height": 1904
+      },
+      "recommendedAspectRatio": "967:1440",
+      "recommendedDimensions": {
+        "width": 967,
+        "height": 1440
+      },
+      "intendedPlacement": [
+        {
+          "chapter": 5,
+          "slot": "Printing case study reveal: pamphlets"
+        }
+      ],
+      "educationalPurpose": "Illustrate how shorter printed formats widened the uses of printing.",
+      "idealImage": "An authentic pamphlet title page with a legible title and imprint."
+    },
+    {
+      "id": "bank-branch",
+      "filename": "bank-branch.webp",
+      "path": "./bank-branch.webp",
+      "creditPath": "./credits.html#bank-branch",
+      "title": "Teller cages at the Indiana National Bank (1970)",
+      "kind": "Archival",
+      "creator": "Jack E. Boucher",
+      "credit": "Jack E. Boucher · Historic American Buildings Survey, Library of Congress",
+      "source": "Historic American Buildings Survey, Library of Congress",
+      "sourceUrl": "https://www.loc.gov/resource/hhh.in0057.photos/?sp=14",
+      "originalImageUrl": "https://tile.loc.gov/storage-services/master/pnp/habshaer/in/in0000/in0057/photos/065075pu.tif",
+      "downloadUrl": "https://tile.loc.gov/storage-services/master/pnp/habshaer/in/in0000/in0057/photos/065075pu.tif",
+      "license": {
+        "name": "Public domain in the U.S. (HABS photograph)",
+        "url": "https://guides.loc.gov/p-and-p-rights-and-restrictions/rights"
+      },
+      "changes": "Resized and converted to WebP.",
+      "alt": "Numbered metal teller windows line a marble counter inside the Indiana National Bank.",
+      "width": 1440,
+      "height": 1013,
+      "bytes": 170448,
+      "downloadedDimensions": {
+        "width": 5000,
+        "height": 3518
+      },
+      "recommendedAspectRatio": "1440:1013",
+      "recommendedDimensions": {
+        "width": 1440,
+        "height": 1013
+      },
+      "intendedPlacement": [
+        {
+          "chapter": 5,
+          "slot": "ATM experiment: staffed-branch side"
+        }
+      ],
+      "educationalPurpose": "Make the staffed counter model tangible before the ATM comparison.",
+      "idealImage": "An archival bank interior with multiple teller positions visible."
+    },
+    {
+      "id": "atm",
+      "filename": "atm.webp",
+      "path": "./atm.webp",
+      "creditPath": "./credits.html#atm",
+      "title": "Customer at an ATM",
+      "kind": "Editorial photograph",
+      "creator": "Peter Griffin",
+      "credit": "Peter Griffin · Public Domain Pictures via Wikimedia Commons",
+      "source": "Public Domain Pictures via Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ATMUser.140209.jpg",
+      "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/69/ATMUser.140209.jpg",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/ATMUser.140209.jpg/1280px-ATMUser.140209.jpg",
+      "license": {
+        "name": "Public domain dedication by the creator",
+        "url": "https://commons.wikimedia.org/wiki/File:ATMUser.140209.jpg#Licensing"
+      },
+      "changes": "Converted to WebP.",
+      "alt": "A customer uses a brightly lit cash machine set into a wall at night.",
+      "width": 1280,
+      "height": 848,
+      "bytes": 82242,
+      "downloadedDimensions": {
+        "width": 1280,
+        "height": 848
+      },
+      "recommendedAspectRatio": "1280:848",
+      "recommendedDimensions": {
+        "width": 1280,
+        "height": 848
+      },
+      "intendedPlacement": [
+        {
+          "chapter": 5,
+          "slot": "ATM experiment: self-service side"
+        }
+      ],
+      "educationalPurpose": "Show a customer performing a routine banking transaction at a machine.",
+      "idealImage": "A landscape photograph with a person and the ATM both visible in the same frame."
+    },
+    {
+      "id": "spreadsheet",
+      "filename": "spreadsheet.png",
+      "path": "./spreadsheet.png",
+      "creditPath": "./credits.html#spreadsheet",
+      "title": "VisiCalc running on an Apple II",
+      "kind": "Archival",
+      "creator": "Gortu (screenshot), via Apple II History",
+      "credit": "Gortu (screenshot), via Apple II History · Wikimedia Commons",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Visicalc.png",
+      "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Visicalc.png",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Visicalc.png",
+      "license": {
+        "name": "Public domain (text-only screen)",
+        "url": "https://commons.wikimedia.org/wiki/File:Visicalc.png#Licensing"
+      },
+      "changes": "Original PNG, at its native resolution.",
+      "alt": "A black screen displays a VisiCalc worksheet in bright green, with rows of items and costs.",
+      "width": 560,
+      "height": 384,
+      "bytes": 2936,
+      "downloadedDimensions": {
+        "width": 560,
+        "height": 384
+      },
+      "recommendedAspectRatio": "560:384",
+      "recommendedDimensions": {
+        "width": 560,
+        "height": 384
+      },
+      "intendedPlacement": [
+        {
+          "chapter": 5,
+          "slot": "Spreadsheet case study"
+        }
+      ],
+      "educationalPurpose": "Show the actual interface of early spreadsheet software.",
+      "idealImage": "A pixel-crisp screenshot of an authentic early spreadsheet interface.",
+      "editorialNote": "Native 560 × 384 capture. Use as an inset and preserve the pixels."
+    },
+    {
+      "id": "early-computing",
+      "filename": "early-computing.webp",
+      "path": "./early-computing.webp",
+      "creditPath": "./credits.html#early-computing",
+      "title": "Reprogramming ENIAC (1946)",
+      "kind": "Archival",
+      "creator": "Unidentified U.S. Army photographer",
+      "credit": "U.S. Army Photo · Army Research Laboratory Technical Library via Wikimedia Commons",
+      "source": "Army Research Laboratory Technical Library via Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reprogramming_ENIAC.png",
+      "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Reprogramming_ENIAC.png",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Reprogramming_ENIAC.png",
+      "license": {
+        "name": "Public domain in the U.S. (U.S. government work)",
+        "url": "https://www.usa.gov/government-copyright"
+      },
+      "changes": "Resized and converted to WebP.",
+      "alt": "Two women prepare ENIAC by working at a wall of switches, sockets, and cables.",
+      "width": 1440,
+      "height": 938,
+      "bytes": 92728,
+      "downloadedDimensions": {
+        "width": 3758,
+        "height": 2448
+      },
+      "recommendedAspectRatio": "1440:938",
+      "recommendedDimensions": {
+        "width": 1440,
+        "height": 938
+      },
+      "intendedPlacement": [
+        {
+          "chapter": 5,
+          "slot": "Computing timeline: machine programming"
+        }
+      ],
+      "educationalPurpose": "Show the physical work involved in programming an early electronic computer.",
+      "idealImage": "A period photograph showing people configuring cabinet-scale computing hardware."
+    },
+    {
+      "id": "microprocessor",
+      "filename": "microprocessor.webp",
+      "path": "./microprocessor.webp",
+      "creditPath": "./credits.html#microprocessor",
+      "title": "Intel C4004 processor",
+      "kind": "Archival",
+      "creator": "Thomas Nguyen (Stelo.xyz / Pttn)",
+      "credit": "Thomas Nguyen (Stelo.xyz / Pttn) · Wikimedia Commons",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Intel_C4004.jpg",
+      "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/55/Intel_C4004.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/5/55/Intel_C4004.jpg",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "changes": "Resized and converted to WebP.",
+      "alt": "A small Intel C4004 chip with a gold lid and two rows of gold pins.",
+      "width": 1440,
+      "height": 960,
+      "bytes": 64108,
+      "downloadedDimensions": {
+        "width": 6000,
+        "height": 4000
+      },
+      "recommendedAspectRatio": "1440:960",
+      "recommendedDimensions": {
+        "width": 1440,
+        "height": 960
+      },
+      "intendedPlacement": [
+        {
+          "chapter": 5,
+          "slot": "Moore’s law and microprocessors"
+        }
+      ],
+      "educationalPurpose": "Show the scale of an early microprocessor in contrast to room-sized computers.",
+      "idealImage": "A clean macro photograph of an identifiable early chip and its pins."
+    },
+    {
+      "id": "personal-computing",
+      "filename": "personal-computing.webp",
+      "path": "./personal-computing.webp",
+      "creditPath": "./credits.html#personal-computing",
+      "title": "Apple II computer at Musée Bolo",
+      "kind": "Museum photograph",
+      "creator": "Rama and Musée Bolo",
+      "credit": "Rama and Musée Bolo · Wikimedia Commons",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apple_II_IMG_4212.jpg",
+      "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Apple_II_IMG_4212.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Apple_II_IMG_4212.jpg",
+      "license": {
+        "name": "CC BY-SA 2.0 France",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en"
+      },
+      "changes": "Resized and converted to WebP.",
+      "alt": "A beige Apple II setup includes a CRT monitor, two disk drives, and a keyboard.",
+      "width": 1440,
+      "height": 1440,
+      "bytes": 43676,
+      "downloadedDimensions": {
+        "width": 3744,
+        "height": 3744
+      },
+      "recommendedAspectRatio": "1440:1440",
+      "recommendedDimensions": {
+        "width": 1440,
+        "height": 1440
+      },
+      "intendedPlacement": [
+        {
+          "chapter": 5,
+          "slot": "Computing timeline: personal computing"
+        },
+        {
+          "chapter": 5,
+          "slot": "Spreadsheet case study hardware"
+        }
+      ],
+      "educationalPurpose": "Show how computing reached desks and made software useful to more people.",
+      "idealImage": "A complete, period-correct personal computer setup photographed against a plain background."
+    },
+    {
+      "id": "highway",
+      "filename": "highway.webp",
+      "path": "./highway.webp",
+      "creditPath": "./credits.html#highway",
+      "title": "110 Freeway at rush hour",
+      "kind": "Editorial photograph",
+      "creator": "Prayitno",
+      "credit": "Prayitno · Wikimedia Commons",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:110_Freeway_@_Rush_Hour_(18322206624).jpg",
+      "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/34/110_Freeway_%40_Rush_Hour_%2818322206624%29.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/3/34/110_Freeway_%40_Rush_Hour_%2818322206624%29.jpg",
+      "license": {
+        "name": "CC BY 2.0",
+        "url": "https://creativecommons.org/licenses/by/2.0/"
+      },
+      "changes": "Resized and converted to WebP.",
+      "alt": "Busy freeway lanes curve past buildings in Los Angeles, with mountains in the distance.",
+      "width": 1440,
+      "height": 869,
+      "bytes": 254902,
+      "downloadedDimensions": {
+        "width": 5184,
+        "height": 3130
+      },
+      "recommendedAspectRatio": "1440:869",
+      "recommendedDimensions": {
+        "width": 1440,
+        "height": 869
+      },
+      "intendedPlacement": [
+        {
+          "chapter": 5,
+          "slot": "Highway expansion and induced demand"
+        }
+      ],
+      "educationalPurpose": "Provide a visual setting for the induced-travel example.",
+      "idealImage": "A wide, elevated photograph showing heavy traffic and several lanes at once."
+    },
+    {
+      "id": "led-lighting",
+      "filename": "led-lighting.webp",
+      "path": "./led-lighting.webp",
+      "creditPath": "./credits.html#led-lighting",
+      "title": "LED filament lightbulb",
+      "kind": "Editorial photograph",
+      "creator": "Liebeskind",
+      "credit": "Liebeskind · Wikimedia Commons",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:LEDfilamentLightBulbE27.jpg",
+      "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6a/LEDfilamentLightBulbE27.jpg",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/LEDfilamentLightBulbE27.jpg/960px-LEDfilamentLightBulbE27.jpg",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "changes": "Resized and converted to WebP.",
+      "alt": "A clear household bulb shows four yellow LED filaments above its screw base.",
+      "width": 959,
+      "height": 1440,
+      "bytes": 73522,
+      "downloadedDimensions": {
+        "width": 960,
+        "height": 1442
+      },
+      "recommendedAspectRatio": "959:1440",
+      "recommendedDimensions": {
+        "width": 959,
+        "height": 1440
+      },
+      "intendedPlacement": [
+        {
+          "chapter": 7,
+          "slot": "Low-response demand example"
+        },
+        {
+          "chapter": 8,
+          "slot": "Fixed or saturated demand"
+        }
+      ],
+      "educationalPurpose": "Give the household lighting example an identifiable efficiency technology.",
+      "idealImage": "A clean close-up of a recognisable LED household bulb."
+    },
+    {
+      "id": "ai-human-collaboration",
+      "filename": "ai-human-collaboration.webp",
+      "path": "./ai-human-collaboration.webp",
+      "creditPath": "./credits.html#ai-human-collaboration",
+      "title": "Working with an AI chat interface",
+      "kind": "Editorial photograph",
+      "creator": "Viralyft",
+      "credit": "Viralyft · Unsplash",
+      "source": "Unsplash",
+      "sourceUrl": "https://unsplash.com/photos/a-man-sitting-in-front-of-a-laptop-computer-2LI1Rl5b_P4",
+      "originalImageUrl": "https://images.unsplash.com/photo-1682420636597-0786f3406a94?w=1920&fit=max&fm=jpg&q=92",
+      "downloadUrl": "https://images.unsplash.com/photo-1682420636597-0786f3406a94?w=1920&fit=max&fm=jpg&q=92",
+      "license": {
+        "name": "Unsplash License",
+        "url": "https://unsplash.com/license"
+      },
+      "changes": "Resized and converted to WebP.",
+      "alt": "A person types on a laptop displaying a dark chat interface.",
+      "width": 900,
+      "height": 1600,
+      "bytes": 53572,
+      "downloadedDimensions": {
+        "width": 1920,
+        "height": 3412
+      },
+      "recommendedAspectRatio": "900:1600",
+      "recommendedDimensions": {
+        "width": 900,
+        "height": 1600
+      },
+      "intendedPlacement": [
+        {
+          "chapter": 9,
+          "slot": "Modern half of the coal-to-AI transition"
+        }
+      ],
+      "educationalPurpose": "Show the human role in an AI-assisted task.",
+      "idealImage": "A recognisable person-and-screen composition that works as a portrait paired with a wide historical image.",
+      "editorialNote": "Editorial illustration of an AI interaction."
+    },
+    {
+      "id": "legal-services",
+      "filename": "legal-services.webp",
+      "path": "./legal-services.webp",
+      "creditPath": "./credits.html#legal-services",
+      "title": "Reviewing and signing documents",
+      "kind": "Editorial photograph",
+      "creator": "Gabrielle Henderson",
+      "credit": "Gabrielle Henderson · Unsplash",
+      "source": "Unsplash",
+      "sourceUrl": "https://unsplash.com/photos/woman-signing-on-white-printer-paper-beside-woman-about-to-touch-the-documents-HJckKnwCXxQ",
+      "originalImageUrl": "https://images.unsplash.com/photo-1562564055-71e051d33c19?w=1920&fit=max&fm=jpg&q=92",
+      "downloadUrl": "https://images.unsplash.com/photo-1562564055-71e051d33c19?w=1920&fit=max&fm=jpg&q=92",
+      "license": {
+        "name": "Unsplash License",
+        "url": "https://unsplash.com/license"
+      },
+      "changes": "Resized and converted to WebP.",
+      "alt": "Two people review papers at a table while one writes on a document.",
+      "width": 1440,
+      "height": 960,
+      "bytes": 88328,
+      "downloadedDimensions": {
+        "width": 1920,
+        "height": 1280
+      },
+      "recommendedAspectRatio": "1440:960",
+      "recommendedDimensions": {
+        "width": 1440,
+        "height": 960
+      },
+      "intendedPlacement": [
+        {
+          "chapter": 4,
+          "slot": "Legal market expansion examples"
+        },
+        {
+          "chapter": 9,
+          "slot": "Interactive legal services example"
+        }
+      ],
+      "educationalPurpose": "Illustrate the document review and client-facing work in the legal services example.",
+      "idealImage": "A close, editorial photograph of people reviewing paperwork together.",
+      "editorialNote": "Stock photograph used to illustrate document review."
+    },
+    {
+      "id": "software-engineering",
+      "filename": "software-engineering.webp",
+      "path": "./software-engineering.webp",
+      "creditPath": "./credits.html#software-engineering",
+      "title": "Developers at work",
+      "kind": "Editorial photograph",
+      "creator": "Compagnons (@sigmund)",
+      "credit": "Compagnons (@sigmund) · Unsplash",
+      "source": "Unsplash",
+      "sourceUrl": "https://unsplash.com/photos/people-coding-at-monitors-in-workspace-Im_cQ6hQo10",
+      "originalImageUrl": "https://images.unsplash.com/photo-1629904853893-c2c8981a1dc5?w=1920&fit=max&fm=jpg&q=92",
+      "downloadUrl": "https://images.unsplash.com/photo-1629904853893-c2c8981a1dc5?w=1920&fit=max&fm=jpg&q=92",
+      "license": {
+        "name": "Unsplash License",
+        "url": "https://unsplash.com/license"
+      },
+      "changes": "Resized and converted to WebP.",
+      "alt": "Two people work at monitors in a bright office, with a code editor visible in the foreground.",
+      "width": 1440,
+      "height": 960,
+      "bytes": 61298,
+      "downloadedDimensions": {
+        "width": 1920,
+        "height": 1280
+      },
+      "recommendedAspectRatio": "1440:960",
+      "recommendedDimensions": {
+        "width": 1440,
+        "height": 960
+      },
+      "intendedPlacement": [
+        {
+          "chapter": 5,
+          "slot": "Software development timeline"
+        },
+        {
+          "chapter": 9,
+          "slot": "Interactive software engineering backlog"
+        }
+      ],
+      "educationalPurpose": "Ground the software productivity and oversight examples in a recognisable workplace.",
+      "idealImage": "A landscape editorial photo with developers and readable coding context.",
+      "editorialNote": "Editorial image of software development."
+    },
+    {
+      "id": "ai-enabled-occupations",
+      "filename": "ai-enabled-occupations.webp",
+      "path": "./ai-enabled-occupations.webp",
+      "creditPath": "./credits.html#ai-enabled-occupations",
+      "title": "Perception engineer with a collaborative robot",
+      "kind": "Editorial photograph",
+      "creator": "Nicholas-halodi",
+      "credit": "Nicholas-halodi · Wikimedia Commons",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Halodi_Robotics%27_Perception_Engineer_With_a_Humanoid_Collaborative_Robot.jpg",
+      "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Halodi_Robotics%27_Perception_Engineer_With_a_Humanoid_Collaborative_Robot.jpg",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Halodi_Robotics%27_Perception_Engineer_With_a_Humanoid_Collaborative_Robot.jpg/1280px-Halodi_Robotics%27_Perception_Engineer_With_a_Humanoid_Collaborative_Robot.jpg",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "changes": "Converted to WebP.",
+      "alt": "A perception engineer stands beside a white humanoid robot.",
+      "width": 1280,
+      "height": 1280,
+      "bytes": 108872,
+      "downloadedDimensions": {
+        "width": 1280,
+        "height": 1280
+      },
+      "recommendedAspectRatio": "1280:1280",
+      "recommendedDimensions": {
+        "width": 1280,
+        "height": 1280
+      },
+      "intendedPlacement": [
+        {
+          "chapter": 9,
+          "slot": "New categories of work: perception engineering"
+        }
+      ],
+      "educationalPurpose": "Show a concrete role that applies computer vision and machine learning.",
+      "idealImage": "A high-quality photograph of a person and the AI-enabled system they work with."
+    }
+  ]
+}

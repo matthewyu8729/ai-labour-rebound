@@ -1,0 +1,27 @@
+const fs=require('fs'),vm=require('vm'),assert=require('assert');
+vm.runInThisContext(fs.readFileSync(__dirname+'/dist/model.js','utf8'));
+const {calculate:c,classify,defaults}=ReboundModel;
+const base={...defaults,g:25,a:100,z:0,h0:1,w:100,k:0,tau:100,P0:100,Q0:1000,epsilon:0,M:0};
+let passed=0;
+function test(name,fn){fn();passed++;console.log('PASS '+name);}
+const near=(a,b)=>assert(Math.abs(a-b)<1e-7*Math.max(1,Math.abs(b)),`${a} != ${b}`);
+test('Fixture: elasticity 0',()=>{const r=c(base);near(r.h1,.8);near(r.P1,80);near(r.H0,1000);near(r.S,200);near(r.Htotal,800);near(r.totalRebound,0);near(r.net,-20);});
+test('Fixture: elasticity 1',()=>{const r=c({...base,epsilon:1});near(r.Q1,1250);near(r.Htotal,1000);near(r.totalRebound,100);near(r.net,0);});
+test('Fixture: elasticity 2',()=>{const r=c({...base,epsilon:2});near(r.Q1,1562.5);near(r.Htotal,1250);near(r.totalRebound,225);near(r.net,25);});
+test('Fixture: new services',()=>{const r=c({...base,M:20000});near(r.Hexisting,800);near(r.Hnew,200);near(r.existingRebound,0);near(r.totalRebound,100);});
+test('Fixture: no savings',()=>{const r=c({...base,g:0});near(r.S,0);assert.strictEqual(r.totalRebound,null);near(r.Htotal,1000);});
+test('New work with no time savings is not rebound',()=>{const r=c({...base,g:0,M:20000});near(r.Htotal,1200);assert.strictEqual(r.totalRebound,null);});
+test('Full automation cannot restore focal hours',()=>{const r=c({...base,z:100,tau:50,M:1e6,epsilon:2});near(r.Htotal,0);assert.strictEqual(r.requiredGrowth,null);assert.strictEqual(r.newRevenue,null);near(r.totalRebound,0);});
+test('Zero price rejected, not replaced',()=>{const r=c({...base,z:100});assert(!r.valid);near(r.P1,0);assert.strictEqual(r.Q1,undefined);});
+test('Negative price rejected',()=>assert(!c({...base,w:1000}).valid));
+test('AI costs can raise prices and contract demand',()=>{const r=c({...base,k:30,epsilon:2});near(r.P1,110);assert(r.growth<0&&r.totalRebound<0);});
+test('No pass-through means no existing rebound',()=>{const r=c({...base,tau:0,epsilon:5});near(r.Q1,1000);near(r.existingRebound,0);});
+test('Assistance applies only to nonautomated hours',()=>{const r=c({...base,z:20,a:50,tau:0});near(r.r,.72);});
+test('Break-even revenue reproduces baseline',()=>{const r=c(base),s=c({...base,M:r.newRevenue});near(s.Htotal,s.H0);near(s.totalRebound,100);near(r.requiredGrowth,25);});
+test('Dollar pass-through is not percentage pass-through',()=>{const r=c({...base,P0:200,tau:50});near(r.P1,190);});
+test('New service intensity equals h1/P1',()=>{const r=c({...base,M:10000});near(r.lambda,.01);near(r.Hnew,100);});
+test('Invalid domains rejected',()=>{for(const change of [{h0:0},{P0:0},{Q0:0},{a:101},{z:-1},{tau:101},{k:-1},{w:-1},{epsilon:-1},{g:-1},{M:NaN}])assert(!c({...base,...change}).valid);});
+test('Overflow is suspended',()=>assert(!c({...base,epsilon:1e10}).valid));
+test('Classification uses unrounded values',()=>{assert.strictEqual(classify(99.9999).label,'Partial rebound');assert.strictEqual(classify(100.0001).label,'Backfire');assert.strictEqual(classify(100+1e-9).label,'Full rebound');assert.strictEqual(classify(-1).label,'Demand contraction');});
+test('Grid: accounting identities and thresholds',()=>{for(const g of [0,25,100])for(const a of [0,50,100])for(const z of [0,25,100])for(const tau of [0,50,100])for(const epsilon of [0,.5,1,2]){const r=c({...base,g,a,z,tau,epsilon,P0:200,M:10000});assert(r.valid);near(r.Htotal,r.Hexisting+r.Hnew);assert(r.r>=0&&r.r<=1);if(r.S>0)near(r.net,(r.totalRebound-100)*r.S/r.H0);if(r.newRevenue>0)near(c({...base,g,a,z,tau,epsilon,P0:200,M:r.newRevenue}).Htotal,r.H0);}});
+console.log(`${passed} checks passed (including 324 grid scenarios).`);

@@ -1,0 +1,17 @@
+.DS_Store
+.env*
+.openai/
+.sites-checkout/
+*.key
+*.pem
+*.p12
+*.log
+*.xlsx
+*.pdf
+*.zip
+*.tar.gz
+*_Jevons/
+lawyers-source-files/
+node_modules/
+_site/
+__pycache__/

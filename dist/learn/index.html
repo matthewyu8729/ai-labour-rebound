@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An interactive lesson on Jevons’ paradox, the rebound effect, and what cheaper intelligence might mean for paid human work.">
+  <title>Understanding Jevons’ Paradox | Human Labour Rebound Lab</title>
+  <link rel="stylesheet" href="./lesson.css">
+  <script type="module" src="./lesson.mjs"></script>
+<link rel="stylesheet" href="../site-navigation.css"></head>
+<body>
+  <a class="skip" href="#lesson">Skip to the lesson</a>
+  <header class="lab-site-header"><a class="lab-home" href="../#workspace"><img class="lab-logo" src="../assets/lab-logo.png" width="44" height="44" alt=""><span class="lab-wordmark">Human Labour Rebound <span>Lab</span></span></a><nav class="lab-site-nav" aria-label="Main navigation"><a href="../#workspace">Playground</a><a class="lesson-nav" href="../learn/" aria-current="page">Learn the Paradox</a><a class="model-flow-nav" href="../model-flow/">Follow the model</a><a href="../comparison/">Compare</a><details class="occupation-menu"><summary>Occupations</summary><div class="occupation-links"><a href="../occupations/lawyers/">U.S. Lawyers</a><a href="../occupations/software-developers/">Software developers</a><a href="../occupations/graphic-designers/">Graphic designers</a><a href="../occupations/customer-service-representatives/">Customer service representatives</a><a href="../occupations/written-translation/">Written Translation</a></div></details><a class="tycoon-link" href="../game/">AI Tycoon</a></nav></header>
+  <main id="lesson" tabindex="-1">
+    <section id="intro" class="hero" data-chapter="Introduction" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Understanding Jevons’ Paradox</p>
+          <h1 id="hero-title">What if greater efficiency actually makes us <em>consume more?</em></h1>
+          <p class="lead">In 1865, an economist noticed something unexpected. Making a resource more efficient could actually increase the amount of that resource society consumes. Today, the same phenomenon may help explain how artificial intelligence will reshape human work.</p>
+          <a class="cta" href="#origins">Explore the paradox</a>
+        </div>
+        <div class="hero-art" data-image="industrial-revolution" data-eager>
+          <div class="art-fallback" aria-hidden="true"></div>
+        </div>
+        <div class="hero-question">
+          <span>Greater efficiency</span>
+          <svg viewBox="0 0 110 16" aria-hidden="true"><path d="M1 8h105m-8-6 8 6-8 6"/></svg>
+          <span>Greater consumption<span class="question-mark">?</span></span>
+        </div>
+      </div>
+    </section>
+    <div class="chapter-bar">
+      <div class="progress-track" aria-hidden="true"><div id="progress-fill"></div></div>
+      <div class="wrap chapter-nav">
+        <span class="chapter-count" id="chapter-count">01 / 11</span>
+        <nav id="chapter-links" aria-label="Lesson chapters">
+          <a href="#intro" aria-current="location">Introduction</a>
+          <a href="#origins">Origins</a>
+          <a href="#steam">Steam lab</a>
+          <a href="#mechanism">Mechanism</a>
+          <a href="#timeline">Timeline</a>
+          <a href="#rebound">Rebound</a>
+          <a href="#elasticity">Elasticity</a>
+          <a href="#limits">Limits</a>
+          <a href="#ai">AI &amp; work</a>
+          <a href="#quiz">Quiz</a>
+          <a href="#research">Research</a>
+        </nav>
+      </div>
+    </div>
+    <noscript><p class="wrap notice">Enable JavaScript to use the simulations and view the chapter images. The chapter text and source notes are available below.</p></noscript>
+
+    <section id="origins" class="chapter archive" data-chapter="Origins" aria-labelledby="origins-title">
+      <div class="wrap">
+        <div class="chapter-heading">
+          <p class="eyebrow">02 / Origins</p>
+          <h2 id="origins-title">The coal question</h2>
+          <p>Britain’s factories, mines and railways relied on coal. William Stanley Jevons asked what would happen to total coal use as engineers learned to do more work with each tonne.</p>
+        </div>
+        <div class="portrait-band">
+          <div data-image="jevons-portrait"></div>
+          <div>
+            <blockquote>“It is wholly a confusion of ideas to suppose that the economical use of fuel is equivalent to a diminished consumption. The very contrary is the truth.”</blockquote>
+            <p>William Stanley Jevons, <cite>The Coal Question</cite>, 1865</p>
+            <details class="source"><summary>Read the original argument</summary><p><a href="https://www.inist.org/Library/1865.Jevons.The_Coal_Question.Macmillan.pdf#page=81">The Coal Question, chapter VII</a> traces how fuel savings could make coal-powered activity profitable in more places.</p></details>
+          </div>
+        </div>
+        <div class="story">
+          <div class="story-panel" id="story-panel" aria-label="Steam history illustration">
+            <div id="story-rail" class="story-rail" aria-label="Choose a stage"></div>
+            <div id="story-visual"></div>
+          </div>
+          <ol id="story-steps" class="story-steps">
+            <li data-stage="0"><h3>Coal goes in. Water comes out.</h3><p>Early Newcomen engines burned coal to pump water from mines. The engine repeatedly heated and cooled its cylinder, using extra fuel each cycle.</p></li>
+            <li data-stage="1"><h3>Watt keeps the cylinder hot.</h3><p>His separate condenser let steam cool in a different chamber. The engine could do the same work with less coal.</p><details class="source"><summary>Engine history</summary><p><a href="https://collection.sciencemuseumgroup.org.uk/objects/co50928/watts-second-separate-condenser-1765-condensers">Science Museum Group’s Watt condenser</a> explains how the design saved fuel.</p></details></li>
+            <li data-stage="2"><h3>Steam power becomes cheaper to run.</h3><p>When each pumping cycle takes less coal, its fuel bill falls. Installation, labour and maintenance still matter.</p></li>
+            <li data-stage="3"><h3>More uses can pay for themselves.</h3><p>Some sites can now justify installing an engine. Other producers can adapt steam power to work that used to be too expensive.</p></li>
+            <li data-stage="4"><h3>Steam spreads across industries.</h3><p>Factories use it to drive machines. Mines use it for pumping and hauling. Railway companies burn fuel to move goods and passengers.</p></li>
+            <li data-stage="5" class="prediction-step">
+              <fieldset id="prediction">
+                <legend>What would you predict?</legend>
+                <p>If steam engines become more fuel-efficient, what happens to total coal consumption?</p>
+                <div class="choices">
+                  <button type="button" data-prediction="down">It decreases.</button>
+                  <button type="button" data-prediction="same">It stays the same.</button>
+                  <button type="button" data-prediction="up">It increases.</button>
+                  <button type="button" data-prediction="depends">It depends on how much usage expands.</button>
+                </div>
+                <p id="prediction-feedback" class="feedback" role="status" hidden></p>
+              </fieldset>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section id="steam" class="chapter" data-chapter="Steam lab" aria-labelledby="steam-title">
+      <div class="wrap">
+        <div class="chapter-heading"><p class="eyebrow">03 / Interactive experiment</p><h2 id="steam-title">Run the steam economy</h2><p>Start with 100 engines that each burn one tonne of coal per year. Change the fuel required per engine, then see what happens when steam power catches on.</p></div>
+        <div class="lab-layout">
+          <div class="controls">
+            <p class="eyebrow">Illustrative scenario</p>
+            <div id="steam-controls"></div>
+            <div id="steam-presets" class="button-row" aria-label="Steam experiment presets"></div>
+            <button type="button" class="text-button" id="steam-reset">Reset experiment</button>
+          </div>
+          <div class="lab-results">
+            <div class="result-heading"><div><span class="field-title">Coal used per year</span><strong class="big"><span id="coal-total">50</span> <small>tonnes</small></strong></div><span class="result-label" id="steam-outcome">No rebound</span></div>
+            <div id="steam-bars"></div>
+            <div id="steam-marks" class="steam-marks" aria-hidden="true"></div>
+            <p class="fine" id="engine-count"></p>
+            <dl class="readouts" id="steam-stats"></dl>
+            <p class="feedback" id="steam-message" role="status"></p>
+            <details class="source"><summary>How coal use is calculated</summary><p>Each engine uses 1 tonne × (1 − the fuel reduction). Multiply by the number of engines to get actual use. To find expected use, keep the number of engines at 100.</p></details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="mechanism" class="chapter mechanism" data-chapter="Mechanism" aria-labelledby="mechanism-title">
+      <div class="wrap">
+        <div class="chapter-heading"><p class="eyebrow">04 / The mechanism</p><h2 id="mechanism-title">Where does the extra demand come from?</h2><p>Lower costs can change what buyers can afford and what producers can offer. Select any step to follow the two pathways.</p></div>
+        <div class="flow-layout">
+          <div class="flow" id="flow" role="group" aria-label="Demand expansion flowchart"></div>
+          <div id="flow-detail" class="flow-detail" aria-live="polite"></div>
+        </div>
+        <div class="latent"><strong>Latent demand</strong><p>Potential demand that has yet to materialise because a service is too expensive, hard to access, or impractical.</p></div>
+        <div id="mechanisms" class="mechanisms"></div>
+        <details class="source"><summary>Economic background</summary><p><a href="https://www.nber.org/papers/w24235">James Bessen, <cite>AI and Jobs: The Role of Demand</cite></a>, studies why demand response matters for the employment effects of productivity.</p></details>
+      </div>
+    </section>
+
+    <section id="timeline" class="chapter archive" data-chapter="Timeline" aria-labelledby="timeline-title">
+      <div class="wrap">
+        <div class="chapter-heading"><p class="eyebrow">05 / Timeline</p><h2 id="timeline-title">When technology changed what people could do</h2><p>These cases show different kinds of expansion. Each asks what became easier, what grew, and whether the evidence tells us anything about total resource use.</p></div>
+        <div id="timeline-tabs" class="timeline-tabs" role="tablist" aria-label="Historical cases"></div>
+        <div id="timeline-cases"></div>
+      </div>
+    </section>
+
+    <section id="rebound" class="chapter dark" data-chapter="Rebound" aria-labelledby="rebound-title">
+      <div class="wrap">
+        <div class="chapter-heading"><p class="eyebrow">06 / Measuring rebound</p><h2 id="rebound-title">How much of the saving comes back?</h2><p>The rebound effect is the share of expected savings offset by how people and businesses respond. Start at 100 units. Efficiency alone would bring use down to 50.</p></div>
+        <div class="rebound-layout">
+          <div><p class="field-title">Choose what actually happens</p><div id="rebound-options" class="choices"></div><p id="rebound-message" class="feedback" role="status"></p></div>
+          <div class="rebound-chart"><p class="field-title">Resource consumption</p><div id="rebound-bars"></div><strong class="big"><span id="rebound-percent">0</span><small>% rebound</small></strong></div>
+        </div>
+        <details class="source"><summary>Show the mathematics</summary><p><strong>Rebound (%) = (actual use − fixed-usage use) ÷ (baseline use − fixed-usage use) × 100.</strong></p><p>With actual use of 75, the response brings back 25 of the 50 units initially saved. That’s 50% rebound. A value above 100% means use exceeds 100 units. Rebound is undefined if the initial saving is zero.</p><p>In our labour research, use means total paid human hours in a defined market or occupation. Translating hours into a headcount requires assumptions about hours per worker and how work is distributed.</p><p><a href="https://www.sciencedirect.com/science/article/pii/S0921800907004405">Sorrell and Dimitropoulos, <cite>The Rebound Effect</cite></a></p></details>
+      </div>
+    </section>
+
+    <section id="elasticity" class="chapter" data-chapter="Elasticity" aria-labelledby="elasticity-title">
+      <div class="wrap">
+        <div class="chapter-heading"><p class="eyebrow">07 / Demand elasticity</p><h2 id="elasticity-title">How much more would people buy?</h2><p>Elasticity measures how responsive purchases are to a change in price. Use the same 40% drop in resource use per unit and buyer price in three illustrative markets.</p></div>
+        <div class="lab-layout">
+          <div class="controls">
+            <div id="elastic-controls"></div>
+            <div id="market-presets" class="market-presets" aria-label="Compare three markets"></div>
+            <p class="fine">The markets share a baseline of 100 units of output and 100 units of resource use. Each starts at a price index of 100.</p>
+          </div>
+          <div class="lab-results">
+            <div class="result-heading"><div><span class="field-title">Resource used</span><strong class="big"><span id="elastic-total">0</span> <small>units</small></strong></div><span class="result-label" id="elastic-outcome"></span></div>
+            <div id="demand-curve"></div>
+            <div id="elastic-bars"></div>
+            <p class="feedback" id="elastic-message" role="status"></p>
+            <details class="source"><summary>See the assumptions</summary><p>With constant elasticity ε and a price ratio of 0.60, output is 100 × 0.60<sup>−ε</sup>. Each unit now uses 0.60 units of resource. This setup produces backfire at ε &gt; 1. The research model also accounts for cost shares, incomplete pass-through and new services.</p></details>
+          </div>
+        </div>
+        <details class="expand"><summary>What makes demand more or less responsive?</summary><dl class="factor-list"><div><dt>Unmet need and affordability</dt><dd>More households may consider legal advice when they can afford it.</dd></div><div><dt>Different buyers and uses</dt><dd>Software serves many kinds of organisations. Cheaper development can make niche tools worthwhile.</dd></div><div><dt>General-purpose technologies</dt><dd>A technology useful across several industries has more potential applications.</dd></div><div><dt>Market saturation</dt><dd>When most rooms are already lit, lower running costs may prompt only modest changes.</dd></div><div><dt>Substitutes</dt><dd>Buyers may switch between competing services when relative prices change.</dd></div></dl></details>
+      </div>
+    </section>
+
+    <section id="limits" class="chapter limits" data-chapter="Limits" aria-labelledby="limits-title">
+      <div class="wrap">
+        <div class="chapter-heading"><p class="eyebrow">08 / Limits</p><h2 id="limits-title">Where the paradox breaks down</h2><p>Efficiency creates room for demand to grow. Whether it does depends on buyers, firms and the resources they still need.</p></div>
+        <div class="limits-layout">
+          <div id="limits-list"></div>
+          <div class="decision" id="decision" aria-labelledby="decision-title">
+            <h3 id="decision-title">Would your market see strong rebound?</h3>
+            <p class="fine">Think of a service or resource as you work through the questions.</p>
+            <div id="decision-step"></div>
+            <button type="button" id="decision-reset" class="text-button">Start over</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="ai" class="chapter artificial" data-chapter="AI &amp; work" aria-labelledby="ai-title">
+      <div class="wrap">
+        <div class="chapter-heading"><p class="eyebrow">09 / From coal to AI</p><h2 id="ai-title">What happens when intelligence becomes cheaper?</h2><p>AI can reduce human time per task. Lower costs and new capabilities may also increase the amount and variety of work demanded.</p></div>
+        <div class="era-split"><div data-image="industrial-revolution"></div><div data-image="ai-human-collaboration"></div></div>
+        <div class="forces" aria-label="Two opposing forces determining paid human hours">
+          <div class="force saving"><span class="force-arrow" aria-hidden="true">↓</span><div><h3>Less human time per task</h3><p>Automation and assistance reduce paid hours per unit of work.</p></div></div>
+          <div class="force growth"><span class="force-arrow" aria-hidden="true">↑</span><div><h3>More tasks, more kinds of tasks</h3><p>Cheaper or newly viable services can expand total work.</p></div></div>
+        </div>
+        <p class="takeaway">Total human hours can rise or fall. The outcome depends on how much activity grows compared with how much human time each task saves.</p>
+
+        <article class="ai-experiment" aria-labelledby="legal-title">
+          <div class="experiment-heading"><div><p class="eyebrow">Illustrative experiment</p><h3 id="legal-title">Who can afford legal help?</h3><p>AI-assisted research cuts the assumed cost of a legal matter by $30. Decide how much of that saving reaches clients.</p></div><div data-image="legal-services"></div></div>
+          <ol class="legal-flow" id="legal-flow"><li>AI-assisted research</li><li>Lower cost</li><li>Buyer fee <strong id="legal-fee"></strong></li><li>Affordable matters <strong id="legal-matters"></strong></li><li>Human hours <strong id="legal-hours"></strong></li></ol>
+          <div class="lab-layout"><div class="controls" id="legal-controls"></div><div class="lab-results"><div id="legal-bars"></div><p class="feedback" id="legal-message" role="status"></p></div></div>
+          <details class="source"><summary>Scenario assumptions and the Justice Gap evidence</summary><p>The demonstration starts at $100, 10 matters and two human hours per matter. The hypothetical buyers can afford 6 additional matters at $90, 7 more at $80, and 9 more at $70. AI reduces the hours per matter to 1.4.</p><p>The <a href="https://justicegap.lsc.gov/resource/2022-justice-gap-report/">Legal Services Corporation’s 2022 Justice Gap report</a> found that low-income Americans received no or insufficient legal help for 92% of their substantially consequential civil legal problems. That documents unmet need. It does not measure willingness to pay or price elasticity. Free legal aid and funded capacity also matter.</p></details>
+        </article>
+
+        <article class="ai-experiment" aria-labelledby="software-title">
+          <div class="experiment-heading"><div><p class="eyebrow">Illustrative experiment</p><h3 id="software-title">Which software projects become viable?</h3><p>Make developers faster, then increase the share of implementation that AI handles. Watch which projects fit their budgets and how many human hours remain.</p></div><div data-image="software-engineering"></div></div>
+          <div class="lab-layout"><div class="controls"><div id="software-controls"></div><button type="button" class="text-button" id="software-reset">Reset backlog</button></div><div class="lab-results"><div id="software-summary"></div><ul class="projects" id="software-projects"></ul></div></div>
+          <details class="source"><summary>See the backlog assumptions</summary><p>Each project has a cost ceiling and a baseline block of implementation work. Estimated cost includes a fixed share and a variable share that scales with the human time remaining. Human hours add a fixed review and maintenance block for any approved project. Budgets, work and oversight are all illustrative.</p></details>
+        </article>
+
+        <div class="work-types">
+          <div data-image="ai-enabled-occupations"></div>
+          <div><h3>Work can change in four ways</h3><dl class="factor-list"><div><dt>Automated tasks</dt><dd>An assistant handles the first pass of a routine extraction.</dd></div><div><dt>Faster human tasks</dt><dd>A lawyer reviews a longer document in the same time.</dd></div><div><dt>New tasks within a job</dt><dd>An engineer validates AI output and documents errors.</dd></div><div><dt>New roles and industries</dt><dd>A specialist evaluates or maintains AI systems deployed in workplaces.</dd></div></dl>
+          <details class="source"><summary>From tasks to occupations</summary><p>Changes in paid hours for one occupation and changes in economy-wide employment are different questions. <a href="https://www.aeaweb.org/articles?id=10.1257/jep.33.2.3">Acemoglu and Restrepo on automation and new tasks</a> and <a href="https://www.aeaweb.org/articles?id=10.1257/jep.29.3.3">Autor on tasks and workplace automation</a> describe several of the channels that connect them.</p></details></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="quiz" class="chapter" data-chapter="Quiz" aria-labelledby="quiz-title">
+      <div class="wrap">
+        <div class="chapter-heading"><p class="eyebrow">10 / Quiz</p><h2 id="quiz-title">Test your understanding</h2><p>Five questions about what happens when it takes less to make more.</p></div>
+        <div class="quiz-panel" id="quiz-panel"></div>
+      </div>
+    </section>
+
+    <section id="research" class="chapter dark research" data-chapter="Research" aria-labelledby="research-title">
+      <div class="wrap">
+        <div class="chapter-heading"><p class="eyebrow">11 / Explore the research</p><h2 id="research-title">Can AI expand the demand for human work faster than it reduces the human work required per task?</h2><p>The Human Labour Rebound Lab explores this question with an economic model, empirical research and five occupation studies.</p></div>
+        <p class="takeaway">Now that you understand the paradox, explore how large the rebound could be.</p>
+        <div class="research-actions"><a class="cta" href="../#workspace">Open the simulator</a><a class="cta secondary" href="../game/">Play AI Tycoon</a></div>
+        <nav class="research-links" aria-label="Occupation research"><a href="../occupations/lawyers/">Legal services</a><a href="../occupations/software-developers/">Software engineering</a><a href="../occupations/graphic-designers/">Graphic design</a><a href="../occupations/customer-service-representatives/">Customer service representatives</a><a href="../occupations/written-translation/">Translators</a><a href="../comparison/">Compare all five occupations</a></nav>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap lesson-footer"><a href="../#workspace">Human Labour Rebound Lab</a><a href="../images/learn/credits.html">Image credits</a><a href="#intro">Back to the introduction</a></footer>
+</body>
+</html>

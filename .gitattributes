@@ -1,2 +1,5 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Preserve the original bundled font license verbatim.
+dist/game/assets/space-grotesk-OFL.txt -text

@@ -1,0 +1,155 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Research site browser tests</title>
+<h1>Research site browser tests</h1>
+<pre id="log"></pre>
+<iframe title="Test page" width="1380" height="900"></iframe>
+<script type="module">
+const frame = document.querySelector('iframe');
+const base = new URL('./ai-labour-rebound/', location.href);
+const log = text => document.querySelector('#log').textContent += text + '\n';
+const check = (ok, message) => { if (!ok) throw Error(message); };
+const doc = () => frame.contentDocument;
+const one = selector => {
+  const el = doc().querySelector(selector);
+  check(el, 'Missing ' + selector);
+  return el;
+};
+const all = selector => [...doc().querySelectorAll(selector)];
+const click = selector => one(selector).click();
+const change = (selector, value, type = 'change') => {
+  const el = one(selector);
+  el.value = value;
+  el.dispatchEvent(new Event(type, {bubbles:true}));
+};
+const saveKey = 'lab.ai-tycoon.save';
+const loaded = () => new Promise(resolve => frame.onload = resolve);
+async function open(ref, width = 1380) {
+  frame.width = width;
+  const ready = loaded();
+  frame.src = new URL(ref,base);
+  await ready;
+  check(one('.lab-logo').naturalWidth, 'Broken logo on ' + ref);
+  for (const el of all('a[href],img[src],link[href],script[src],source[srcset]')) {
+    const url = new URL(el.href || el.src || el.srcset, doc().baseURI);
+    if (url.origin === base.origin) check(url.href.startsWith(base.href), 'Outside project ' + url);
+  }
+}
+function scenario(ref) {
+  const url = new URL(ref);
+  check(url.pathname === base.pathname, 'Playground link outside project');
+  return JSON.parse(url.searchParams.get('scenario'));
+}
+async function test() {
+  check(['127.0.0.1','localhost'].includes(location.hostname), 'Run only on a local test server');
+  await open('./');
+  const slider = 'input[type=range][data-path="segments.0.time.three.g"]';
+  const before = one('#total-rebound').textContent;
+  change(slider, 50, 'input');
+  check(before !== one('#total-rebound').textContent, 'Playground slider');
+  for (const key of ['demand','heatmap','sales','market','time','waterfall']) {
+    click('[data-view="' + key + '"]');
+    one('[data-view="' + key + '"][aria-pressed=true]');
+    one('#econ-chart svg');
+  }
+  const ready = loaded();
+  click('.model-flow-nav');
+  await ready;
+  check(all('[data-node]').length >= 95, 'Missing flowchart nodes');
+  click('[data-node="s0-epsilon"]');
+  check(!one('#explanation').hidden, 'Flowchart explanation');
+  const back = one('#return-link').href;
+  check(scenario(back).segments[0].time.three.g === .5, 'Scenario transfer');
+  await open(back, 390);
+  check(one(slider).value === '50', 'Round trip at mobile width');
+  log('PASS Playground slider, six charts, model trace and mobile scenario return');
+
+  await open('comparison/');
+  for (const mode of ['time','price','scenario']) {
+    click('[data-run-button="' + mode + '"]');
+    check(!one('[data-run="' + mode + '"]').hidden, 'Comparison ' + mode);
+  }
+  click('.span-marker');
+  one('.span-tip:not([hidden])');
+  const links = all('.span-row-name').map(button => {
+    button.click();
+    return one('.span-source a').href;
+  });
+  check(new Set(links).size === 5, 'Five study links');
+  for (const link of links) {
+    check(link.startsWith(base.href + 'occupations/'), 'Study route ' + link);
+    await open(link, 390);
+    const central = one('#rebound').textContent;
+    for (const preset of ['low','high']) {
+      change('#preset',preset);
+      check(one('#rebound').textContent !== central, 'Study preset ' + link);
+    }
+    change('#preset','central');
+    const input = '#controls input[type=range]';
+    change(input, one(input).value === '0' ? 1 : 0, 'input');
+    check(one('#preset').value === 'custom', 'Custom study input');
+    click('#reset');
+    check(one('#rebound').textContent === central, 'Reset ' + link);
+    check(scenario(one('#workspace-link').href).segments.length >= 2, 'Study export');
+  }
+  log('PASS comparison modes, tooltip and all five mobile studies, presets and resets');
+
+  for (const slug of ['translation','graphic-design','customer-service','software-development']) {
+    await open('occupations/' + slug + '/');
+    click('[data-run-button="price"]');
+    check(!one('[data-run="price"]').hidden, 'Supplementary comparison ' + slug);
+  }
+  log('PASS four supplementary occupation pages');
+  await open('learn/');
+  for (let i=0; i<80 && !all('.lesson-image img').length; i++)
+    await new Promise(resolve => setTimeout(resolve, 50));
+  const images = all('.lesson-image img');
+  check(images.length > 0, 'Lesson image manifest');
+  await Promise.all(images.map(img => { img.loading = 'eager'; return img.decode(); }));
+  click('#steam-presets button:last-child');
+  check(one('#steam-outcome').dataset.outcome === 'Backfire', 'Steam experiment');
+  click('#quiz-panel .choices button');
+  one('.feedback:not([hidden])');
+  await open(one('.image-caption a').href);
+  check(all('img').length >= 25, 'Credits gallery');
+  await open('legacy.html');
+  one('#hours-chart svg');
+  log('PASS lesson images, credits, experiment, quiz and legacy chart');
+
+  check(!localStorage.getItem(saveKey), 'Use a fresh local origin for the game test');
+  try {
+    await open('game/',390);
+    await one('.title-art').decode();
+    click('[data-action="setup"]');
+    one('#firm-name').value = 'Test Firm';
+    one('#campaign-seed').value = '42';
+    click('#setup-form [type=submit]');
+    click('[data-action="review"]');
+    click('[data-action="run"]');
+    one('dialog[open] [data-action="next"]');
+    await open('game/');
+    click('[data-action="continue"]');
+    click('dialog[open] [data-action="economics"]');
+    check(scenario(one('dialog a[href*="scenario="]').href).segments.length >= 1, 'Game export');
+    click('dialog [data-action="dismiss"]');
+    click('dialog [data-action="next"]');
+    check(one('[data-action="review"]').textContent.includes('2'), 'Saved year');
+    for (let year = 2; year <= 10; year++) {
+      doc().querySelector('[data-action="reply"]')?.click();
+      click('[data-action="review"]');
+      click('dialog [data-action="run"]');
+      click('dialog [data-action="next"]');
+    }
+    one('[data-action="replay"]');
+    log('PASS AI Tycoon mobile start, save, desktop resume, model export and ten-year campaign');
+  } finally { localStorage.removeItem(saveKey); }
+}
+try {
+  await test();
+  log('Browser tests passed');
+  document.body.dataset.result = 'passed';
+} catch (error) {
+  log('FAIL ' + error.message + '\n' + error.stack);
+  document.body.dataset.result = 'failed';
+}
+</script>

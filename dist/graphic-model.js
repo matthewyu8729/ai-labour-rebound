@@ -1,0 +1,1 @@
+(function(root){function preset(key){const s=ScenarioModel.copy(GraphicData.central),m=s.segments[0],f=s.segments[1];if(key==='low'){m.market.tau=0;Object.assign(m.demand.buyers,{i:0,c:0});f.D=1;f.F=.95;}if(key==='high'){m.market.tau=1;Object.assign(m.demand.buyers,{i:1/.9-1,L:.54,c:.2,v:.5});f.D=1.17;f.F=1.05;}return s;}root.GraphicModel={preset};})(globalThis);
